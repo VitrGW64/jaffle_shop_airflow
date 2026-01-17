@@ -1,0 +1,12 @@
+jaffle_shop_docker_config:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: warehouse-postgres 
+      user: warehouse
+      password: warehouse
+      port: 5432
+      dbname: warehouse
+      schema: analytics_dev
+      threads: 4

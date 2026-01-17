@@ -1,0 +1,9 @@
+.git
+.env
+.DS_Store
+__pycache__/
+logs/
+.venv
+airflow_webserver.pid
+airflow.db
+airflow.cfg

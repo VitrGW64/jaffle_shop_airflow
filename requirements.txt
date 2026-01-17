@@ -1,0 +1,5 @@
+dlt[postgres]
+dlt[parquet]
+pandas
+dbt-core 
+dbt-postgres

@@ -1,0 +1,12 @@
+# Airflow System Config
+AIRFLOW_UID=1000
+AIRFLOW__CORE__PARALLELISM=3
+
+# Database Credentials
+POSTGRES_USER=warehouse
+POSTGRES_PASSWORD=warehouse
+POSTGRES_DB=warehouse
+
+AIRFLOW_DB_USER=airflow
+AIRFLOW_DB_PASSWORD=airflow
+AIRFLOW_DB_NAME=airflow

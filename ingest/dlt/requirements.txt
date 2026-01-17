@@ -1,0 +1,4 @@
+dlt[postgres]
+dlt[parquet]
+pandas
+psycopg2-binary

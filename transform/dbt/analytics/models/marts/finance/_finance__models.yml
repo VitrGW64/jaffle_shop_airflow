@@ -1,0 +1,24 @@
+version: 2
+
+models:
+  - name: fct_orders
+    description: "Orders placed at Jaffle Shop with associated payment information."
+    columns:
+      - name: order_id
+        description: "Primary key of the order."
+      - name: amount
+        description: '{{ doc("order_amount") }}'
+      - name: status
+        description: "The current status of the order."
+
+  - name: dim_customers
+    description: "The primary table for customer information, including calculated loyalty metrics."
+    columns:
+      - name: customer_id
+        description: "Primary key of the customer."
+      - name: lifetime_value
+        description: '{{ doc("lifetime_value") }}'
+      - name: first_order_date
+        description: '{{ doc("first_order_date") }}'
+      - name: number_of_orders
+        description: "Total count of orders placed by this customer."

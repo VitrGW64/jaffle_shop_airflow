@@ -1,0 +1,30 @@
+
+# Secrets
+.env
+*.env
+*.json
+
+# dbt
+target/
+logs/
+dbt_modules/
+dbt_internal_packages/
+manifest.json
+run_results.json
+partial_parse.msgpack
+graph.gpickle
+semantic_manifest.json
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+*.log
+*.logs

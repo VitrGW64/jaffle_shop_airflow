@@ -1,0 +1,10 @@
+# put your configuration values here
+
+[runtime]
+log_level="INFO"  # the system log level of dlt
+# use the dlthub_telemetry setting to enable/disable anonymous usage data reporting, see https://dlthub.com/docs/reference/telemetry
+dlthub_telemetry = true
+
+[pipeline]
+pipeline_name = "jaffle_shop_ingestion"
+dataset_name = "raw_jaffle_shop"

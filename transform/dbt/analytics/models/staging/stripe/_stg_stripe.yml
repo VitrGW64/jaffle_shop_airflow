@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: stg_stripe__payments
+    description: "Cleaned and standardized payment records from the Stripe API."
+    columns:
+      - name: payment_id
+        tests:
+          - unique
+          - not_null
+      - name: order_id
+        tests:
+          - relationships:
+              to: ref('stg_jaffle_shop__orders')
+              field: order_id
+      - name: amount
+        description: '{{ doc("payment_amount") }}'

@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: jaffle_shop
+    database: warehouse
+    schema: raw_jaffle_shop
+    tables:
+      - name: customers
+      - name: orders
+        config:
+          loaded_at_field: _dlt_extracted_at
+          freshness:
+            warn_after: {count: 24, period: hour}
